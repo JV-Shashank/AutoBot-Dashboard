@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+.navbar {
+  background: #1f2937;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #374151;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 180px;
+  flex: 1;
+}
+
+.chart-container,
+.logs-panel {
+  background: #1f2937;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
